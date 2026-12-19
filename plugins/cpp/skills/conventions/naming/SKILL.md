@@ -1,6 +1,8 @@
 ---
 name: naming
 description: Use when naming, renaming or reviewing the name of any C++ type, concept, function, variable, member, constant or namespace, including while writing new code.
+metadata:
+  always-on: true
 ---
 
 # C++ naming
