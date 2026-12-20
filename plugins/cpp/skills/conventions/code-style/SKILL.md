@@ -1,6 +1,8 @@
 ---
 name: code-style
 description: "Use when writing, editing or reviewing any C++ code: formatting, initialization, braces, constants, integer types, comments or clang-tidy findings."
+metadata:
+  always-on: true
 ---
 
 # C++ code style
