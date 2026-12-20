@@ -11,10 +11,10 @@ config:
 ---
 flowchart TB
     Dev([Maintainer]):::outside
-    Mkt[tjentic marketplace]:::outside
+    Mkt[tommystandards marketplace]:::outside
     Agent[Claude Code or Codex]:::outside
     CI[plugin-template check]:::outside
-    subgraph Repo[cpp-standards]
+    subgraph Repo[tommystandards/cpp]
         Plugin[cpp plugin]:::inside
         Skills[Convention skills]:::inside
     end
@@ -58,14 +58,14 @@ The toolchain is g++ (GCC), CMake and gdb. Windows toolchains and APIs are not c
 
 ### Load the conventions in an agent session
 
-Every tjentic plugin is installed from one marketplace, `tommystandards/marketplace`, as `<name>@tjentic`, at the commit it pins. This repository publishes no marketplace of its own, and the `cpp` entry in the marketplace's [`plugins.toml`](https://github.com/tommystandards/marketplace/blob/main/plugins.toml) is still to be added. Until then, `cpp@tjentic` doesn't resolve.
+Every tommystandards plugin is installed from one marketplace, `tommystandards/marketplace`, as `<name>@tommystandards`, at the commit it pins. This repository publishes no marketplace of its own, and the `cpp` entry in the marketplace's [`plugins.toml`](https://github.com/tommystandards/marketplace/blob/main/plugins.toml) is still to be added. Until then, `cpp@tommystandards` doesn't resolve.
 
 Once it is listed, register the marketplace and install `cpp` in the intended checkout.
 
-- **Claude Code.** Run `claude plugin marketplace add tommystandards/marketplace`, then `claude plugin install cpp@tjentic --scope local`.
-- **Codex.** Run `codex plugin marketplace add tommystandards/marketplace`, then `codex plugin add cpp@tjentic`.
+- **Claude Code.** Run `claude plugin marketplace add tommystandards/marketplace`, then `claude plugin install cpp@tommystandards --scope local`.
+- **Codex.** Run `codex plugin marketplace add tommystandards/marketplace`, then `codex plugin add cpp@tommystandards`.
 
-This plugin ships no hooks. For a pull request or working change, use [the shared `dev:review` skill](https://github.com/tommystandards/dev-standards) to review the whole change against its adopted standards.
+This plugin ships no hooks. For a pull request or working change, use [the shared `dev:review` skill](https://github.com/tommystandards/dev) to review the whole change against its adopted standards.
 
 ## Layout
 

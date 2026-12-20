@@ -8,7 +8,7 @@ plugin lives under `plugins/`, and both of its manifests list its skill folders.
 Use the shared `dev:adopting-conventions` task for changes to a shared rule.
 
 A deterministic step, such as a project generator, is a script in `src/`, not a
-skill. Follow the [documentation conventions](https://github.com/tommystandards/documentation-standards)
+skill. Follow the [documentation conventions](https://github.com/tommystandards/documentation)
 when writing prose.
 
 There is no build. CI runs the
@@ -18,7 +18,7 @@ To run it locally, check out plugin-template at the commit pinned in
 checkout:
 
 ```sh
-uv run --locked python plugins/template/skills/tasks/new-skill/scripts/check_skills.py /path/to/cpp-standards
+uv run --locked python plugins/template/skills/tasks/new-skill/scripts/check_skills.py /path/to/cpp
 ```
 
 Compile every complete C++ example in a skill with `g++ -std=c++23 -Wall -Wextra`
