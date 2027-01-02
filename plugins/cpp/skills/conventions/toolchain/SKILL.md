@@ -1,6 +1,11 @@
 ---
 name: toolchain
 description: Use when creating, configuring, editing or reviewing a C++ project's CMakeLists.txt, CMakePresets.json, compiler, C++ standard, warnings, sanitizers, debugger, editor setup or build and test gate.
+metadata:
+  covers-files: ["**/CMakeLists.txt", "**/*.cmake", "**/CMakePresets.json", "**/CMakeUserPresets.json", "**/.clang-tidy", "**/.clang-format", "**/.clangd"]
+  covers-commands: ["cmake"]
+  loads-on: {write: CMakePresets.json}
+  not-on: {write: src/export.cpp}
 ---
 
 # C++ toolchain

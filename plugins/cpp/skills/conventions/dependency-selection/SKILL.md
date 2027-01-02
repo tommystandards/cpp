@@ -1,6 +1,11 @@
 ---
 name: dependency-selection
 description: Use when choosing, adding, removing or reviewing a C++ library or backport, writing FetchContent in CMake, or deciding whether to write a helper yourself instead.
+metadata:
+  covers-files: ["**/CMakeLists.txt", "**/*.cmake", "**/vcpkg.json", "**/conanfile.py", "**/conanfile.txt"]
+  covers-new-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm"]
+  loads-on: {create: src/retry.cpp}
+  not-on: {write: src/retry.cpp}
 ---
 
 # C++ dependency selection

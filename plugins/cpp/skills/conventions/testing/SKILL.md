@@ -1,6 +1,12 @@
 ---
 name: testing
 description: "Use when writing, reviewing, laying out or running C++ tests: Catch2 cases, CTest registration, test targets, tiers or regression tests."
+metadata:
+  covers-files: ["**/tests/**", "**/test/**", "**/*_test.cpp", "**/*_tests.cpp", "**/*Test.cpp", "**/*Tests.cpp"]
+  covers-text: {"**/*.cpp": ["TEST_CASE", "catch2"], "**/CMakeLists.txt": ["add_test", "catch_discover_tests", "enable_testing"]}
+  covers-commands: ["ctest"]
+  loads-on: {write: tests/export.cpp}
+  not-on: {write: src/export.cpp}
 ---
 
 # C++ testing
