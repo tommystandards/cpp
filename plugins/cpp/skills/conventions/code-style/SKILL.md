@@ -2,7 +2,7 @@
 name: code-style
 description: "Use when writing, editing or reviewing any C++ code: formatting, initialization, braces, constants, integer types, comments or clang-tidy findings."
 metadata:
-  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/.clang-tidy", "**/.clang-format"]
+  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl", "**/.clang-tidy", "**/.clang-format"]
   loads-on: {write: src/export.cpp}
   not-on: {write: src/export.py}
 ---

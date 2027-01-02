@@ -2,7 +2,7 @@
 name: error-handling
 description: "Use when writing, changing or reviewing C++ that can fail or handles a failure: std::expected, an error enum or structured error, noexcept, or where a failure is logged."
 metadata:
-  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm"]
+  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl"]
   loads-on: {write: src/export.cpp}
   not-on: {write: src/export.py}
 ---

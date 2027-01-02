@@ -3,7 +3,7 @@ name: project-layout
 description: Use when creating a C++ project, adding a library or executable target, adding, placing or reviewing a header or source file, or placing third-party code.
 metadata:
   covers-files: ["**/CMakeLists.txt", "**/*.cmake"]
-  covers-new-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm"]
+  covers-new-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl"]
   loads-on: {create: src/export.cpp}
   not-on: {write: src/export.cpp}
 ---

@@ -2,11 +2,11 @@
 name: testing
 description: "Use when writing, reviewing, laying out or running C++ tests: Catch2 cases, CTest registration, test targets, tiers or regression tests."
 metadata:
-  covers-files: ["**/tests/**", "**/test/**", "**/*_test.cpp", "**/*_tests.cpp", "**/*Test.cpp", "**/*Tests.cpp"]
-  covers-text: {"**/*.cpp": ["TEST_CASE", "catch2"], "**/CMakeLists.txt": ["add_test", "catch_discover_tests", "enable_testing"]}
+  covers-files: ["**/tests/**/*.cpp", "**/tests/**/*.cc", "**/tests/**/*.cxx", "**/tests/**/*.h", "**/tests/**/*.hh", "**/tests/**/*.hpp", "**/tests/**/*.hxx", "**/tests/**/*.ixx", "**/tests/**/*.cppm", "**/tests/**/*.inc", "**/tests/**/*.ipp", "**/tests/**/*.tpp", "**/tests/**/*.inl", "**/test/**/*.cpp", "**/test/**/*.cc", "**/test/**/*.cxx", "**/test/**/*.h", "**/test/**/*.hh", "**/test/**/*.hpp", "**/test/**/*.hxx", "**/test/**/*.ixx", "**/test/**/*.cppm", "**/test/**/*.inc", "**/test/**/*.ipp", "**/test/**/*.tpp", "**/test/**/*.inl", "**/tests/**/CMakeLists.txt", "**/test/**/CMakeLists.txt", "**/*_test.cpp", "**/*_test.cc", "**/*_test.cxx", "**/*_tests.cpp", "**/*_tests.cc", "**/*_tests.cxx", "**/*Test.cpp", "**/*Test.cc", "**/*Test.cxx", "**/*Tests.cpp", "**/*Tests.cc", "**/*Tests.cxx"]
+  covers-text: {"**/*.cpp": ["TEST_CASE", "catch2"], "**/*.cc": ["TEST_CASE", "catch2"], "**/*.cxx": ["TEST_CASE", "catch2"], "**/CMakeLists.txt": ["add_test", "catch_discover_tests", "enable_testing"]}
   covers-commands: ["ctest"]
   loads-on: {write: tests/export.cpp}
-  not-on: {write: src/export.cpp}
+  not-on: {write: tests/test_export.py}
 ---
 
 # C++ testing

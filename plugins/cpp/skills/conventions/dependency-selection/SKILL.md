@@ -3,8 +3,9 @@ name: dependency-selection
 description: Use when choosing, adding, removing or reviewing a C++ library or backport, writing FetchContent in CMake, or deciding whether to write a helper yourself instead.
 metadata:
   covers-files: ["**/CMakeLists.txt", "**/*.cmake", "**/vcpkg.json", "**/conanfile.py", "**/conanfile.txt"]
-  covers-new-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm"]
-  loads-on: {create: src/retry.cpp}
+  covers-new-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl"]
+  covers-text: {"**/*.cpp": ["#include <"], "**/*.cc": ["#include <"], "**/*.cxx": ["#include <"], "**/*.h": ["#include <"], "**/*.hh": ["#include <"], "**/*.hpp": ["#include <"], "**/*.hxx": ["#include <"], "**/*.ixx": ["#include <"], "**/*.cppm": ["#include <"], "**/*.inc": ["#include <"], "**/*.ipp": ["#include <"], "**/*.tpp": ["#include <"], "**/*.inl": ["#include <"]}
+  loads-on: {write: src/retry.cpp, text: "#include <nonstd/expected.hpp>"}
   not-on: {write: src/retry.cpp}
 ---
 

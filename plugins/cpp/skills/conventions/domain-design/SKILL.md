@@ -2,7 +2,7 @@
 name: domain-design
 description: Use when writing, changing or reviewing any C++ class, struct or function, or deciding how to model data, which type owns an operation, validation and decoding, binary layouts or where external effects happen.
 metadata:
-  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm"]
+  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl"]
   loads-on: {write: src/export.cpp}
   not-on: {write: src/export.py}
 ---
