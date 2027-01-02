@@ -34,7 +34,7 @@ flowchart TB
 | 1 | The maintainer writes each convention in full in one skill, as [`template:writing`](https://github.com/tommystandards/plugin-template/blob/main/plugins/template/skills/conventions/writing/SKILL.md) says |
 | 2 | Both manifests list the skill folder, so both clients find every skill |
 | 3 | The marketplace pins the commit a client installs. `cpp` isn't listed there yet |
-| 4 | The agent lists each skill by its description and reads the one for the subject at hand |
+| 4 | The agent lists each skill by its description and reads the one for the subject at hand. TJentic gives it that skill itself, before a step the skill's `metadata` names |
 | 5 | CI fails when a skill is misplaced, misnamed or not listed in a manifest |
 
 ## Using the conventions

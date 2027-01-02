@@ -2,7 +2,9 @@
 name: naming
 description: Use when naming, renaming or reviewing the name of any C++ type, concept, function, variable, member, constant or namespace, including while writing new code.
 metadata:
-  always-on: true
+  covers-files: ["**/*.cpp", "**/*.cc", "**/*.cxx", "**/*.h", "**/*.hh", "**/*.hpp", "**/*.hxx", "**/*.ixx", "**/*.cppm", "**/*.inc", "**/*.ipp", "**/*.tpp", "**/*.inl"]
+  loads-on: {write: src/export.cpp}
+  not-on: {write: src/export.py}
 ---
 
 # C++ naming
